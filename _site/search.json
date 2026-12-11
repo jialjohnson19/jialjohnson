@@ -11,7 +11,7 @@
     "href": "index.html",
     "title": "Jia Li-Leigh Johnson",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "Hello! My name is Jia Johnson, and welcome to my portfolio.\nI am a two-time University of Florida alumna! I completed my bachelor’s degree in Marine Science in May 2025 and my master’s degree in Applied Data Science in December 2026. I am currently continuing my education at UF, pursuing a Ph.D. in Fisheries and Aquatic Sciences. (#tripleGator!)\nI am interested in the applications of data science and technology in environmental science. Beyond the technical side of research, I want to focus on how science relates to people. Specifically, how it can inform decision-making, and how the importance of our marine resources can be better communicated.\nI created this portfolio to share the research, projects, and collaborations I have been part of.\nI hope you enjoy exploring some of my work! Please feel free to reach out with any questions or opportunities for collaboration.\n\n\n\nRGB Depth Camera Testing and Development with MER Consultants\nFisheries Data Scientist Specialist for Dr. Edward Camp and the South Atlantic Fishery Management Council\nSeagrass Survey Check-In with GAIA Environmental Group\nAssessment Analyst for Environmental Assessment Services (EAS)"
   },
   {
     "objectID": "projects.html",
@@ -19,5 +19,33 @@
     "title": "Projects",
     "section": "",
     "text": "Here are some of the projects I’ve worked on."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Jia Li-Leigh Johnson",
+    "section": "",
+    "text": "I am a two-time University of Florida alumna, having completed my bachelor’s degree in Marine Science in May 2025 and my master’s degree in Applied Data Science in December 2026. I am currently continuing my education at UF, pursuing a Ph.D. in Fisheries and Aquatic Sciences.\nMy interests lie at the intersection of marine science, data science, and technology, with a focus on their applications to fisheries and environmental research.\nThis portfolio is a collection of research, technical projects, and professional collaborations I have been involved in throughout my academic and professional journey.\nI invite you to explore my work and feel free to reach out with any questions or opportunities for collaboration!"
+  },
+  {
+    "objectID": "index.html#what-i-work-on",
+    "href": "index.html#what-i-work-on",
+    "title": "Jia Li-Leigh Johnson",
+    "section": "",
+    "text": "(Skill area 1): one line about it\n(Skill area 2): one line about it\n(Skill area 3): one line about it"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Jia Li-Leigh Johnson",
+    "section": "Get in touch",
+    "text": "Get in touch\nEmail: JIALJOHNSON@GMAIL.COM Phone: (941)416-2044"
+  },
+  {
+    "objectID": "index.html#my-recent-jobs-and-collaborations",
+    "href": "index.html#my-recent-jobs-and-collaborations",
+    "title": "Jia Li-Leigh Johnson",
+    "section": "",
+    "text": "RGB Depth Camera Testing and Development with MER Consultants\nFisheries Data Scientist Specialist for Dr. Edward Camp and the South Atlantic Fishery Management Council\nSeagrass Survey Check-In with GAIA Environmental Group\nAssessment Analyst for Environmental Assessment Services (EAS)"
   }
 ]

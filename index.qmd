@@ -2,6 +2,27 @@
 title: "Jia Li-Leigh Johnson"
 ---
 
-This is a Quarto website.
+# About me
+Hello! My name is Jia Johnson, and welcome to my portfolio. 
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a two-time University of Florida alumna! I completed my bachelor's degree in Marine Science in May 2025 and my master's degree in Applied Data Science in December 2026. 
+I am currently continuing my education at UF, pursuing a Ph.D. in Fisheries and Aquatic Sciences. (#tripleGator!)
+
+I am interested in the applications of data science and technology in environmental science. Beyond the technical side of research, I want to focus on how 
+science relates to people. Specifically, how it can inform decision-making, and how the importance of our marine resources can be better communicated. 
+
+I created this portfolio to share the research, projects, and collaborations I have been part of. 
+
+I hope you enjoy exploring some of my work! Please feel free to reach out with any questions or opportunities for collaboration. 
+
+## My recent jobs and collaborations:  
+
+- RGB Depth Camera Testing and Development with MER Consultants 
+- Fisheries Data Scientist Specialist for Dr. Edward Camp and the South Atlantic Fishery Management Council 
+- Seagrass Survey Check-In with GAIA Environmental Group 
+- Assessment Analyst for Environmental Assessment Services (EAS)
+
+# Get in touch
+
+Email: JIALJOHNSON@GMAIL.COM
+Phone: (941)416-2044
