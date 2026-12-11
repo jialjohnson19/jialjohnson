@@ -15,7 +15,7 @@ I created this portfolio to share the research, projects, and collaborations I h
 
 I hope you enjoy exploring some of my work! Please feel free to reach out with any questions or opportunities for collaboration. 
 
-## My recent jobs and collaborations:  
+## Recent Jobs and Collaborations 
 
 - RGB Depth Camera Testing and Development with MER Consultants 
 - Fisheries Data Scientist Specialist for Dr. Edward Camp and the South Atlantic Fishery Management Council 
@@ -25,4 +25,5 @@ I hope you enjoy exploring some of my work! Please feel free to reach out with a
 # Get in touch
 
 Email: JIALJOHNSON@GMAIL.COM
+
 Phone: (941)416-2044
